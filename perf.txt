@@ -1,0 +1,9 @@
+#FENNIX-BIO1(M) performance in steps/sec for various system sizes
+
+#nat   A100  1cpu  2cpu  4cpu    A100,ASE   A100,ASE,gpu_preproc
+48     450   87    105   122     155        200
+73     450   60    72    83      153        220
+124    450   18    27    32      151        180-220
+
+#water A100    A100,skin1.5   A100,ASE  4cpu,ASE
+648    350     440            180       3.5

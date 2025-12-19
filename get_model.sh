@@ -1,0 +1,1 @@
+wget https://github.com/FeNNol-tools/FeNNol-PMC/raw/refs/heads/main/FENNIX-BIO1/fennix-bio1M.fnx
